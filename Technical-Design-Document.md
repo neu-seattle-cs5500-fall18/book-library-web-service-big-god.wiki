@@ -8,7 +8,7 @@ Technical Design Document is divided into the following sections:
 * [Ambiguous Areas Open to Interpretation](#Ambiguous-Areas-Open-to-Interpretation)
 * [Open questions to be Answered Later](#Open-questions-to-be-answered-later)
 
-## The big tasks to accomplish:
+## The big tasks to accomplish
 @#$%^&*(
 
 ## Types of technologies needed:
