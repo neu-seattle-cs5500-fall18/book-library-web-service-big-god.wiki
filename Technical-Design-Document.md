@@ -29,10 +29,10 @@ Technical Design Document is divided into the following sections:
 4. JSON
 
 ## High-level architecture of the application:
-(data models and how they will likely interact)
+To be determined
 
 ## Ambiguous areas that might be open to interpretation:
-@#$%^&*(
+1. How many people will be using this service?
 
 ## Open questions to be answered later:
-@#$%^&*(
+1. Is it necessary to dockerize the database and backend for automatic deployment?
