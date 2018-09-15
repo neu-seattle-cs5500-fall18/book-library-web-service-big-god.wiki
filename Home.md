@@ -10,5 +10,7 @@ This wiki contains initial design docs and Press release / FAQ of team **Big God
 
 ## Contacts:
 Shuwan Huang: 
+
 Chang Liu: liu.chang1@husky.neu.edu
-Bicheng Xu: 
+
+Bicheng Xu: xu.bic@husky.neu.edu
