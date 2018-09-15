@@ -1,9 +1,24 @@
 # Technical Design Document
 
-The goal of this is to identify and describe (in a few paragraphs each, not a book):
+Technical Design Document is divided into the following sections:
 
-What are the big tasks that you need to accomplish
-What types of technologies are you are going to need to use / learn about
-A high-level architecture of your application (data models and how they will likely interact)
-What areas are ambiguous - what might be open to interpretation?
-Any open questions your team has about the project that may be answered later
+* [Big Tasks to Accomplish](#The-big-task-to-accomplish)
+* [Types of Technologies Needed](#Types-of-technologies-needed)
+* [High-level architecture of the application](#High-level-architecture-of-the-application)
+* [Ambiguous Areas Open to Interpretation](#Ambiguous-Areas-Open-to-Interpretation)
+* [Open questions to be Answered Later](#Open-questions-to-be-answered-later)
+
+## The big task to accomplish:
+@#$%^&*(
+
+## Types of technologies needed:
+@#$%^&*(
+
+## High-level architecture of the application:
+(data models and how they will likely interact)
+
+## Ambiguous areas that might be open to interpretation:
+@#$%^&*(
+
+## Open questions to be answered later:
+@#$%^&*(
