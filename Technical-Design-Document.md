@@ -4,7 +4,7 @@ Technical Design Document is divided into the following sections:
 
 * [Big Tasks to Accomplish](#the-big-tasks-to-accomplish)
 * [Types of Technologies Needed](#types-of-technologies-needed)
-* [High-level architecture of the application](#high-level-architecture-of-the-application)
+* [High-level Architecture of the Application](#high-level-architecture-of-the-application)
 * [Ambiguous Areas Open to Interpretation](#ambiguous-areas-that-might-be-open-to-interpretation)
 * [Open questions to be Answered Later](#open-questions-to-be-answered-later)
 
