@@ -20,7 +20,13 @@ Technical Design Document is divided into the following sections:
 5. Design the authentication logic for users to login
 
 ## Types of technologies needed:
+1. PostgreSQL
 
+2. Flask + uWSGI
+
+3. Heroku
+
+4. JSON
 
 ## High-level architecture of the application:
 (data models and how they will likely interact)
