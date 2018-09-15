@@ -9,10 +9,18 @@ Technical Design Document is divided into the following sections:
 * [Open questions to be Answered Later](#open-questions-to-be-answered-later)
 
 ## The big tasks to accomplish
-@#$%^&*(
+1. Create a database modal that works for the book library scenario
+
+2. Create proper and efficient queries for backend and database interaction
+
+3. Configure REST API with Flask and design elegant REST API endpoints
+
+4. Configure Flask to handle concurrent requests
+
+5. Design the authentication logic for users to login
 
 ## Types of technologies needed:
-@#$%^&*(
+
 
 ## High-level architecture of the application:
 (data models and how they will likely interact)
