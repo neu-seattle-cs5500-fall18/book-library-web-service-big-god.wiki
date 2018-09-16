@@ -8,7 +8,7 @@ This wiki contains initial design docs and Press release / FAQ of team **Big God
 
 [Press Release / FAQ](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-big-god/wiki/Press-Release-&-FAQ)
 
-[Milestones](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-big-god/wiki/Milestones)
+[Sprint Planning](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-big-god/wiki/Sprint-Planning)
 ## Contacts:
 Shuwan Huang: huang.shuw@husky.neu.edu
 
