@@ -1,15 +1,16 @@
 Welcome to the book-library-web-service-big-god wiki!
 
 ## Introduction
-This wiki contains initial design docs and Press release / FAQ of team **Big God**.
+This wiki contains initial design docs and Press release / FAQ of team **Big God**. We will keep this wiki updated as we build the project.
 
-## Relevant Links
+## Documentation
 [Technical Design Document](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-big-god/wiki/Technical-Design-Document)
 
 [Press Release / FAQ](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-big-god/wiki/Press-Release-&-FAQ)
 
+[Milestones](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-big-god/wiki/Milestones)
 ## Contacts:
-Shuwan Huang: 
+Shuwan Huang: huang.shuw@husky.neu.edu
 
 Chang Liu: liu.chang1@husky.neu.edu
 
