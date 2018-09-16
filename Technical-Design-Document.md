@@ -1,16 +1,9 @@
-# Technical Design Document
+## Project Overview
+Your team needs to build a web-service that presents an API exposing these features. This does not require building a web interface on top of it; though that should definitely be a possible consumer of your API. To that end, you need to come up with a reasonable set of APIs that a developer can call using HTTP. This API needs to be able to accept and return JSON data for ease of inter-operation with other systems since that is a widely accepted data format these days. In addition it should have proper documentation so that any developer can write an API client or interfaces for this service.
+## Table of Contents
 
-Technical Design Document is divided into the following sections:
-
-* [Big Tasks to Accomplish](#the-big-tasks-to-accomplish)
-* [Types of Technologies Needed](#types-of-technologies-needed)
-* [High-level Architecture of the Application](#high-level-architecture-of-the-application)
-* [Ambiguous Areas Open to Interpretation](#ambiguous-areas-that-might-be-open-to-interpretation)
-* [Open questions to be Answered Later](#open-questions-to-be-answered-later)
-
-## The big tasks to accomplish
-1. Create a database modal that works for the book library scenario
-
+## 2. Tasks to Accomplish
+1. Create a database model for storage of book metrics
 2. Create proper and efficient queries for backend and database interaction
 
 3. Configure REST API with Flask and design elegant REST API endpoints
@@ -18,8 +11,7 @@ Technical Design Document is divided into the following sections:
 4. Configure Flask to handle concurrent requests
 
 5. Design the authentication logic for users to login
-
-## Types of technologies needed:
+## 3. Technologies
 1. PostgreSQL
 
 2. Flask + uWSGI
@@ -27,12 +19,8 @@ Technical Design Document is divided into the following sections:
 3. Heroku
 
 4. JSON
-
-## High-level architecture of the application:
-To be determined
-
-## Ambiguous areas that might be open to interpretation:
+## 4. High-level Architecture
+## 5. Ambiguous Areas
 1. How many people will be using this service?
-
-## Open questions to be answered later:
+## 6. Open Questions
 1. Is it necessary to dockerize the database and backend for automatic deployment?
