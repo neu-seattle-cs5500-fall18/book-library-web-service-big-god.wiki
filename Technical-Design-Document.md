@@ -1,26 +1,52 @@
-## Project Overview
-Your team needs to build a web-service that presents an API exposing these features. This does not require building a web interface on top of it; though that should definitely be a possible consumer of your API. To that end, you need to come up with a reasonable set of APIs that a developer can call using HTTP. This API needs to be able to accept and return JSON data for ease of inter-operation with other systems since that is a widely accepted data format these days. In addition it should have proper documentation so that any developer can write an API client or interfaces for this service.
 ## Table of Contents
+* [Big Tasks to Accomplish](#big-tasks-to-accomplish)
+* [Technologies](#technologies)
+* [High-level Architecture](#high-level-architecture)
+* [Ambiguous Areas](#ambiguous-areas)
+* [Open Questions](#open-questions)
+## Big Tasks to Accomplish
+1. Database
 
-## 2. Tasks to Accomplish
-1. Create a database model for storage of book metrics
-2. Create proper and efficient queries for backend and database interaction
+Design a database model for storage of book metrics. Create tables in PostgreSQL.
 
-3. Configure REST API with Flask and design elegant REST API endpoints
+2. API Endpoints
 
-4. Configure Flask to handle concurrent requests
+Design elegant RESTful API endpoints to retrieve information from database. Complete API documentation. Configure RESTful API with Flask.
 
-5. Design the authentication logic for users to login
-## 3. Technologies
-1. PostgreSQL
+3. Back-End
 
-2. Flask + uWSGI
+Create proper and efficient queries for backend and database interaction.
 
-3. Heroku
+4. UI
 
-4. JSON
-## 4. High-level Architecture
-## 5. Ambiguous Areas
+Design a user interface that is friendly to new users and is easy to use. May consider polish the front-end as we're finishing the project.
+
+5. Deploy
+
+Deploy the web service application. 
+
+6. *Concurrent Requests
+
+7. *Login Authentication
+
+## Technologies
+
+Python
+
+Flask (simple web framework) + uWSGI
+
+PostgreSQL (for data storage)
+
+Heroku (for deployments)
+
+GitHub (for source control)
+
+Swagger (for API documentation)
+
+JSON (for API interoperability)
+
+## High-level Architecture
+## Ambiguous Areas
 1. How many people will be using this service?
-## 6. Open Questions
+## Open Questions
 1. Is it necessary to dockerize the database and backend for automatic deployment?
