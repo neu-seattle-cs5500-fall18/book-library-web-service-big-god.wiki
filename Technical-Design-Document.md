@@ -23,9 +23,11 @@ Design a user interface that is friendly to new users and is easy to use. May co
 
 5. Deploy
 
-Deploy the web service application. 
+Deploy the web service application to Heroku. 
 
 6. *Concurrent Requests
+
+To scale up the system.
 
 7. *Login Authentication
 
