@@ -1,9 +1,10 @@
 **1st Sprint (Week 1-2)**
 - Create a project repo and have initial wiki ready.
+- Get familiar with python, flask, etc.  
+- Build a skeleton web service and deploy it to Heroku.
 
 **2nd Sprint (Week 3-4)**
-- Create a endpoint. 
-- Design and implement basic RESTful APIs (e.g. CURD books) in the endpoint. 
+- Design and implement basic RESTful APIs (e.g. CURD books) in the web service. 
 - Document provided APIs.
 
 **3th Sprint (Week 5-6)**
@@ -14,7 +15,6 @@
 **4th Sprint (Week 7-8)**
 - Design and implement complex features like advanced query.
 - Test the application.
-- Deploy to Heroku.
 
 **5th Sprint (Week 9-10)**
 - Deal with concurrency issue and scale up the system.
