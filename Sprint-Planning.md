@@ -1,16 +1,20 @@
-**1st Sprint (Week 1-2)**
+## 1st Sprint:
 - Create a project repo and have initial wiki ready.
 - Get familiar with python, flask, etc.  
 - Build a skeleton web service and deploy it to Heroku.
 
-Week 3 plan:
+**Week 2 Finished**
+- Technical Design Document in Wiki *(Shuwan Huang)*
+- Press Release / FAQ + Technical Design Document in Wiki *(Bicheng Xu)*
+- Sprint Planning in Wiki *(Chang Liu)*
+
+**Week 3 Plan**
 - Create a hello world and deploy to Heroku  - Huang
 - Design Database model - Xu
 - Design Service Architecture diagram - Liu
 - Plan next sprint - Chen
 
-
-**2nd Sprint (Week 3-4)**
+## 2nd Sprint
 - Design and implement basic RESTful APIs (e.g. CURD books) in the web service. 
 - Document provided APIs.
 
