@@ -1,7 +1,8 @@
 ## 1st Sprint:
 - Create a project repo and have initial wiki ready.
 - Get familiar with python, flask, etc.  
-- Build a skeleton web service and deploy it to Heroku.
+- Build a hello world flask web project and deploy to Heroku.
+- Think about database model and high level program design.
 
 **Week 2 Finished**
 - Technical Design Document in Wiki *(Shuwan Huang)*
@@ -15,6 +16,7 @@
 - Plan next sprint - Chen
 
 ## 2nd Sprint:
+- Have a skeleton web service, connect to PostgreSQL and run on Heroku.
 - Design and implement basic RESTful APIs (e.g. CURD books) in the web service. 
 - Document provided APIs.
 
