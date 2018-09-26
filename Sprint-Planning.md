@@ -14,22 +14,22 @@
 - Design Service Architecture diagram - Liu
 - Plan next sprint - Chen
 
-## 2nd Sprint
+## 2nd Sprint:
 - Design and implement basic RESTful APIs (e.g. CURD books) in the web service. 
 - Document provided APIs.
 
-**3th Sprint (Week 5-6)**
+## 3th Sprint:
 - Design database model of books, users, etc. Create tables in PostgreSQL. 
 - Enable endpoint connect to DB successfully.
 - Build a simple front-end for user.
 
-**4th Sprint (Week 7-8)**
+## 4th Sprint:
 - Design and implement complex features like advanced query.
 - Test the application.
 
-**5th Sprint (Week 9-10)**
+## 5th Sprint：
 - Deal with concurrency issue and scale up the system.
 - Polish the frond-end UI.
 
-**6th Sprint (Week 11-12)**
+## 6th Sprint：
 - Final test and bug fix before launch.
