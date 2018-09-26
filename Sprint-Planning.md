@@ -3,6 +3,13 @@
 - Get familiar with python, flask, etc.  
 - Build a skeleton web service and deploy it to Heroku.
 
+Week 3 plan:
+- Create a hello world and deploy to Heroku  - Huang
+- Design Database model - Xu
+- Design Service Architecture diagram - Liu
+- Plan next sprint - Chen
+
+
 **2nd Sprint (Week 3-4)**
 - Design and implement basic RESTful APIs (e.g. CURD books) in the web service. 
 - Document provided APIs.
