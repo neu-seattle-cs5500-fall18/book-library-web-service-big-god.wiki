@@ -1,4 +1,5 @@
 Welcome to the book-library-web-service-big-god wiki!
+Heroku url: https://cs5500-project-biggod.herokuapp.com
 
 ## Introduction
 This wiki contains initial design docs and Press release / FAQ of team **Big God**. We will keep this wiki updated as we build the project.
