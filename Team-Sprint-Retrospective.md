@@ -1,12 +1,14 @@
-### Sprint 1:
-Date: 09/27/2018
-Team members present: Yafang Chen, Shuwan Huang, Chang Liu, Bicheng Xu
-**2 things that went well this sprint**
-Team members are proactive, and ready to take on more tasks.
-Great communication and able to reach agreement on the plan quickly.
+## Sprint 1:
+Date: 09/27/2018  
+Team members present: _Yafang Chen, Shuwan Huang, Chang Liu, Bicheng Xu_   
 
-**2 things that did not go well this sprint**
-This is the first time we are doing sprint so the flow is not very smooth.
+**Things that went well this sprint:**   
+1. Team members are proactive, and ready to take on more tasks.   
+2. Great communication and able to reach agreement on the plan quickly.   
 
-**1 or more thing you will improve this sprint**
-With the weekly sprint, we should be able to get more practice and carry out the sprint in a better flow.
+**Things that did not go well this sprint**   
+1. Because most team members have no python experience before, we didn't achieve a lot of coding work in the first sprint.   
+2. This is the first time we are doing sprint so the flow is not very smooth.   
+
+**Things you will improve this sprint**   
+1. With the weekly sprint, we should be able to get more practice and carry out the sprint in a better flow.
