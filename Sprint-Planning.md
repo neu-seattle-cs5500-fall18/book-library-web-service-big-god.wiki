@@ -18,7 +18,7 @@
 ## 2nd Sprint:
 **Individual task plan**
 - Build PostgreSQL schema and have a few record test data *(Bicheng Xu)*
-- Design and document APIs for the project by Swagger. Start implement logic for basic APIs. *(Yafang Chen, Shuwan Huang, Chang Liu)*
+- Design all APIs for the project. Start implement API logic with flask restplus to generate Swagger API document. *(Yafang Chen, Shuwan Huang, Chang Liu)*
 
 ## 3th Sprint:
 - Design database model of books, users, etc. Create tables in PostgreSQL. 
