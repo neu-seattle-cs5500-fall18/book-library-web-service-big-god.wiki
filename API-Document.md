@@ -52,6 +52,6 @@ GET /user=user_id/book=book_id/note=note_id
 
 - See which books are loaned out and to whom; also see whether they have returned them on time or not   
 ```
-GET /book=book_id/loanedOut/status  
+GET /book=book_id/loanedOut  
 ``` 
 
