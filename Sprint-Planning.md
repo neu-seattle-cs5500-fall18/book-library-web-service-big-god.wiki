@@ -9,16 +9,16 @@
 - Press Release / FAQ + Technical Design Document in Wiki *(Bicheng Xu)*
 - Sprint Planning in Wiki *(Chang Liu)*
 
-**Week 3 Plan**
-- Create a hello world and deploy to Heroku  - Huang
-- Design Database model - Xu
-- Design Service Architecture diagram - Liu
-- Plan next sprint - Chen
+**Week 3 Finished**
+- Create a hello world and deploy to Heroku *(Shuwan Huang)*
+- Design Database model *(Bicheng Xu)*
+- Design Services Diagram *(Chang Liu)*
+- Plan next sprint *(Yafang Chen)*
 
 ## 2nd Sprint:
-- Have a skeleton web service, connect to PostgreSQL and run on Heroku.
-- Design and implement basic RESTful APIs (e.g. CURD books) in the web service. 
-- Document provided APIs.
+**Individual task plan**
+- Build PostgreSQL schema and have a few record test data *(Bicheng Xu)*
+- Design and document APIs for the project by Swagger. Start implement logic for basic APIs. *(Yafang Chen, Shuwan Huang, Chang Liu)*
 
 ## 3th Sprint:
 - Design database model of books, users, etc. Create tables in PostgreSQL. 
