@@ -1,6 +1,6 @@
 - Add, remove, and update books in my library   
 ```
-PUT /user=user_id/book=book_id   
+PUT /user=user_id/book
 DELETE /user=user_id/book=book_id   
 POST /user=user_id/book=book_id   
 GET /user=user_id/book=book_id   
