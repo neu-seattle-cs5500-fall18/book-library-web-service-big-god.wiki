@@ -1,9 +1,9 @@
-- Add, remove, and update books in my library   
+- Add, remove, and update books in my library
 ```
-PUT /user=user_id/book
-DELETE /user=user_id/book=book_id   
-POST /user=user_id/book=book_id   
-GET /user=user_id/book=book_id   
+GET /book/{book_id}  
+POST /user/{user_id}/book
+PUT /book/{book_id}
+DELETE /book/{book_id}   
 ```
 
 - Find books by a particular author   
@@ -54,4 +54,3 @@ GET /user=user_id/book=book_id/note=note_id
 ```
 GET /book=book_id/loanedOut  
 ``` 
-
