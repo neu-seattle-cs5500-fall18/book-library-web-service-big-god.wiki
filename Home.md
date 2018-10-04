@@ -7,7 +7,7 @@ This wiki contains initial design docs and Press release / FAQ of team **Big God
 ## Documentation
 [Technical Design Document](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-big-god/wiki/Technical-Design-Document)
 
-[API Documentation]()
+[API Documentation](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-big-god/wiki/API-Documentation)
 
 [Press Release / FAQ](https://github.com/neu-seattle-cs5500-fall18/book-library-web-service-big-god/wiki/Press-Release-&-FAQ)
 
