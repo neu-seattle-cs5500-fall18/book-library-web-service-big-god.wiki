@@ -58,15 +58,13 @@ GET /books?author_firstname=Stephen&author_lastname=Hawking&year_start=1815&year
 POST /loans
 {
   'book_id': book_id,
-  'to_user_id': user_id,
-  'return_date': date,
+  'borrower_id': user_id,
+  'due': date,
 }
-```
-
-- Remind the individual I loaned my book to that they need to return it by some date I've chosen   
-```
-POST /reminder?book={book_id}
-{toWhom: user_id, returnDate: date}
+PUT /loans?loan_id={loan_id}
+{
+  'return_date': current,
+}
 ```
 
 - Add, remove or update notes about a particular book for later reference    
@@ -83,5 +81,5 @@ DELETE /notes?note_id={note_id}
 
 - See which books are loaned out and to whom; also see whether they have returned them on time or not   
 ```
-GET /loans?returned=false&fields=to_user_id&return_date
+GET /loans?book_owner_id={user_id}&fields=returned&return_date
 ``` 
