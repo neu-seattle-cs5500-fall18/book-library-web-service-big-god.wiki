@@ -1,6 +1,7 @@
+Team members present: _Yafang Chen, Shuwan Huang, Chang Liu, Bicheng Xu_   
+
 ## Sprint 1:
 Date: 09/27/2018  
-Team members present: _Yafang Chen, Shuwan Huang, Chang Liu, Bicheng Xu_   
 
 **Things that went well this sprint:**   
 1. Team members are proactive, and ready to take on more tasks.   
@@ -15,3 +16,58 @@ Team members present: _Yafang Chen, Shuwan Huang, Chang Liu, Bicheng Xu_
 **Things you will improve this sprint**   
 1. With the weekly sprint, we should be able to get more practice and carry out the sprint in a better flow.
 2. Update the progress more frequently within the team.
+
+
+## Sprint 2:
+Date: 10/03/2018  
+
+**Things that went well this sprint:**   
+1. Team members worked together to design the most appropriate database model for the book library web service
+2. Communication was very effective.
+
+**Things that did not go well this sprint**   
+1. It takes some time for us to figure out the best database model.
+2. The task was not distributed evenly between team members.
+
+**Things you will improve this sprint**   
+1. We should spend some time together to make sure we all agree on the current design.
+
+## Sprint 3:
+Date: 10/10/2018  
+
+**Things that went well this sprint:**   
+1. We successfully configured and connected to the database from our web application.
+2. We implemented our database operations with Sqlalchemy.
+
+**Things that did not go well this sprint**   
+1. One team member was in charge of configuring the database and this makes it difficult for other team members to know what happened there and how to use that part of code.
+
+**Things you will improve this sprint**   
+1. When a member does his sprint task, he should document his work well and communicate with other team members so that everyone knows what's going on and how to use his work in the future. 
+
+## Sprint 4:
+Date: 10/17/2018  
+
+**Things that went well this sprint:**   
+1. Team members worked together to design the most elegant APIs for the book library web service
+2. Team members reviewed each other's design of the API to discuss and come up with the correct ones.
+3. Team members evenly divided the work of writing API docs and finished it quickly.
+
+**Things that did not go well this sprint**   
+1. We changed part of the design of the database models to make the APIs work. This is inefficient.
+
+**Things you will improve this sprint**   
+1. We should always think ahead when we are designing and implementing things to avoid changing them in the future.
+
+## Sprint 5:
+Date: 10/24/2018  
+
+**Things that went well this sprint:**   
+1. We started to implement the APIs to make them work with the database.
+
+**Things that did not go well this sprint**   
+1. Team members are very proactive and willing to contribute to the team work.
+2. Some of the APIs now work correctly with the database.
+
+**Things you will improve this sprint**   
+1. Some of the API implementations have buys and are hard to debug. We should create tests while implementing them to make sure the API works as expected.
