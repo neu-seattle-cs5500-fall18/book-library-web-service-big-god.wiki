@@ -71,3 +71,15 @@ Date: 10/24/2018
 
 **Things you will improve this sprint**   
 1. Some of the API implementations have buys and are hard to debug. We should create tests while implementing them to make sure the API works as expected.
+
+## Sprint 6:
+Date: 10/31/2018  
+
+**Things that went well this sprint:**   
+1. We improved our API doc, API implements, and database models according to some best practices we learned from class and from reviewing other team's APIs.
+
+**Things that did not go well this sprint**   
+1. This week many team members have midterms and we did not plan the meeting time very well. It should be improved after the midterm week.
+
+**Things you will improve this sprint**   
+1. We need to keep up our work progress and finish the API implements soon.
