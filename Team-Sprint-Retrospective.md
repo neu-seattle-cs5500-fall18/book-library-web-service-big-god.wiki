@@ -83,3 +83,15 @@ Date: 10/31/2018
 
 **Things you will improve this sprint**   
 1. We need to keep up our work progress and finish the API implements soon.
+
+## Sprint 7:
+Date: 11/06/2018  
+
+**Things that went well this sprint:**   
+1. In this sprint, we spent some time to improve and debug our APIs since there are some problems with SQL and ORM operations. For example, joining some tables do not return the desired results.
+
+**Things that did not go well this sprint**   
+1. We need to build more unit tests to make sure every part of our APIs is working as expected.
+
+**Things you will improve this sprint**   
+1. We will spend some time to create unit tests so that debugging will be more efficient.
