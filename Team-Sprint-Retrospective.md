@@ -64,13 +64,14 @@ Date: 10/24/2018
 
 **Things that went well this sprint:**   
 1. We started to implement the APIs to make them work with the database.
+2. Team members are very proactive and willing to contribute to the team work.
+3. Some of the APIs now work correctly with the database.
 
 **Things that did not go well this sprint**   
-1. Team members are very proactive and willing to contribute to the team work.
-2. Some of the APIs now work correctly with the database.
+1. Some of the API implementations have buys and are hard to debug.
 
 **Things you will improve this sprint**   
-1. Some of the API implementations have buys and are hard to debug. We should create tests while implementing them to make sure the API works as expected.
+1. We should create tests while implementing them to make sure the API works as expected.
 
 ## Sprint 6:
 Date: 10/31/2018  
