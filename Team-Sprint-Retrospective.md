@@ -68,7 +68,7 @@ Date: 10/24/2018
 3. Some of the APIs now work correctly with the database.
 
 **Things that did not go well this sprint**   
-1. Some of the API implementations have buys and are hard to debug.
+1. Some of the API implementations have bugs and are hard to debug.
 
 **Things you will improve this sprint**   
 1. We should create tests while implementing them to make sure the API works as expected.
